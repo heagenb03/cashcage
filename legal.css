@@ -118,21 +118,21 @@ strong { color: var(--text); font-weight: 600; }
 
 .section ul { list-style: none; margin-bottom: 12px; }
 .section ul li {
-  display: flex; gap: 10px; margin-bottom: 10px; line-height: 1.6;
+  position: relative; padding-left: 18px; margin-bottom: 10px; line-height: 1.6;
   font-size: 15px; color: var(--body);
 }
-.section ul li::before { content: "\2013"; color: var(--accent); flex-shrink: 0; }
+.section ul li::before { content: "\2013"; color: var(--accent); position: absolute; left: 0; }
 .section ul li:last-child { margin-bottom: 0; }
 .section.danger-list ul li::before { color: var(--danger); }
 
 ol.steps { list-style: none; counter-reset: steps; }
 ol.steps li {
-  display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px;
+  position: relative; padding-left: 36px; margin-bottom: 16px;
   line-height: 1.6; font-size: 15px; color: var(--body); counter-increment: steps;
 }
 ol.steps li:last-child { margin-bottom: 0; }
 ol.steps li::before {
-  content: counter(steps); flex-shrink: 0; margin-top: 1px;
+  content: counter(steps); position: absolute; left: 0; top: 2px;
   width: 22px; height: 22px; border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
   background: var(--accent); color: #fff;
